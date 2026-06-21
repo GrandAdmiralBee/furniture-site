@@ -1,0 +1,6 @@
+{
+  "name": "Реставрация Мебели",
+  "description": "Премиальная реставрация и изготовление мягкой мебели с индивидуальным подходом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

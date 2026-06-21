@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif, ui-sans-serif, system-ui;
+  --font-serif: Georgia, serif, ui-serif, Cambria, "Times New Roman", Times;
+  --font-logo: "Syncopate", sans-serif;
+  
+  --color-gold: #059669;
+  --color-gold-hover: #047857;
+  --color-ochre: #059669;
+  --color-emerald-950: #000000;
+  --color-emerald-900: #171717;
+  --color-emerald-800: #262626;
+  --color-charcoal: #000000;
+  --color-stone-light: #ffffff;
+  --color-brand-orange: #f97316;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-stone-light);
+  color: var(--color-charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom utility for the gold button */
+.btn-gold {
+  @apply bg-gold text-white font-bold px-6 py-3 lg:px-12 lg:py-6 rounded text-[13px] lg:text-[26px] uppercase tracking-wide transition-colors duration-300 hover:bg-[#f97316];
+}
+
+.btn-outline {
+  @apply border border-gold text-gold font-bold px-6 py-3 lg:px-12 lg:py-6 rounded text-[13px] lg:text-[26px] uppercase tracking-wide bg-transparent transition-colors duration-300 hover:bg-[#f97316] hover:border-[#f97316] hover:text-white;
+}
